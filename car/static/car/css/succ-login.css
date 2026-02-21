@@ -1,0 +1,53 @@
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+
+body
+{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('../images/succ-login.jpg') no-repeat center/cover;
+}
+
+
+.container
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  background-color: rgba(91, 0, 248, 0.513);
+  box-shadow: 0 0 60px rgb(151, 90, 255);
+  padding: 100px;
+  border-radius: 35px;
+  backdrop-filter: blur(5px);
+}
+
+
+.container h1
+{
+  color: rgb(255, 255, 255);
+  font-size: 60px;
+  text-shadow: 0 0 20px rgba(251, 251, 251, 0.678);
+}
+
+
+.container a 
+{
+  padding: 20px;
+  font-size: 60px;
+  background-color: rgb(250, 0, 0);
+  border-radius:30px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}

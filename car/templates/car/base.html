@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{% static 'car/css/style.css' %}">
+  <title>{% block title %}{% endblock title %}</title>
+</head>
+<body>
+  <div class="hero">
+    <header>
+
+      <nav class="navbar">
+        <img src="{% static 'car/images/Suzuki.gif' %}" class="logo">
+        <ul>
+        <li><a href="{% url 'myhome' %}">Home</a></li>
+        <li><a href="{% url 'about' %}">About</a></li>
+        <li><a href="{% url 'register' %}">Registration</a></li>
+        <li><a href="{% url 'login' %}">Login</a></li>
+        <li><a href="{% url 'model' %}">Our Models</a></li>
+        <li><a href="{% url 'contact' %}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <h1 style="color: rgb(255, 255, 255); font-size: 100px; text-shadow: 0 0 100px rgba(0, 0, 0, 0.688);">{{status}}</h1>
+
+  </div>
+  {% block content %}
+    
+  {% endblock content %}
+   <!-- Footer Section -->
+   <footer class="footer">
+    <div class="footer-links">
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Contact Us</a>
+      <a href="#">FAQs</a>
+    </div>
+
+    <div class="social-icons">
+      <a href="#"><img src="{% static 'car/images/facebook.png' %}" alt="Facebook" height="80px"></a>
+      <a href="#"><img src="{% static 'car/images/whatsapp.png' %}" alt="Whatsapp" height="80px"></a>
+      <a href="#"><img src="{% static 'car/images/instagram.png' %}" alt="Instagram" height="80px"></a>
+      <a href="#"><img src="{% static 'car/images/youtube.png' %}" alt="youtube" height="80px"></a>
+    </div>
+
+    <p>© 2025 Maruti Suzuki India Limited. All rights reserved.</p>
+    <p>Created by Rudraksh Bhana</p>
+    <p>Student of Swami Vivekanand Govt. P.G. College Neemuch(M.P.)</p>
+  </footer>
+</body>
+</html>

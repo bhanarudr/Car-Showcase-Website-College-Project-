@@ -1,0 +1,130 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background:url("../images/back2.jpg") no-repeat center/cover;
+}
+
+
+.con-container 
+{
+  background: transparent;
+  backdrop-filter: blur(40px);
+  background-color: rgba(0, 0, 0, 0.5);
+  max-width: 1000px;
+  height: 1500px;
+  margin: 50px auto;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius:40px;
+}
+
+
+h1 
+{
+  
+  text-align: center;
+  color: #ffffff;
+  font-size: 70px;
+}
+
+
+form 
+{
+background: transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+
+label 
+{
+  font-weight: bold;
+  font-size: 50px;
+  color: #ffffff;
+}
+
+
+input[type="text"],
+input[type="email"],
+textarea 
+{
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  color: white;
+  border-bottom: 3px solid white;
+  outline: none;
+  border-radius: 5px;
+  font-size: 50px;
+  height: 60px;
+  margin-top:20px ;
+  margin-bottom: 20px;
+}
+
+
+textarea 
+{
+  height: 200px;
+  resize: none;
+}
+
+
+.submit-button 
+{
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.submit-button a 
+{
+  text-decoration: none;
+  color: white;
+}
+
+.submit-button:hover 
+{
+  background-color: #0056b3;
+}
+
+
+.email-section 
+{
+  border-radius: 40px;
+  max-width: 1000px;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter:blur(30px);
+  margin-top: 100px;
+  margin-bottom: 100px;
+  text-align: center;
+}
+
+
+.email-section p 
+{
+  font-size: 40px;
+  color: #fcf7f7;
+}
+
+
+.email-section a 
+{
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.email-section a:hover 
+{
+  text-decoration: underline;
+}

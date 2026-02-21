@@ -1,0 +1,19 @@
+-----------------------------------------for creating database i mysql---------------------------------------------------------
+create database mycar;
+use mycar;
+----------------------------------------for creating Registration Table------------------------------------------------
+
+create table registration(
+  user varchar(50),
+  email varchar(50),
+  password varchar(50),
+  phone varchar(20)
+  );
+
+  ---------------------------------------for creating Login Table-------------------------------------------------------
+
+  create table login(
+    email varchar(50),
+    password varchar(50),
+    phone varchar(20)
+  );
